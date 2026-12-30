@@ -21,6 +21,10 @@ A **Vaultwarden cookbook** for self-hosted password-vault operations. This repos
 
 **Portfolio:** Part of the ZQM Computing cookbook collection, indexed by [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks).
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for the synthetic recovery-drill setup and optional live-service prerequisites.
+
 ## Example
 
 | Path | Purpose | Evidence level |
